@@ -1,6 +1,38 @@
 {
   "versions": [
     {
+      "ver": "2.2.8",
+      "channel": "main",
+      "notes": "เพิ่มวันเข้าเร็ว ย้ายข้อมูลปลอดภัย แจ้งปัญหาเอง",
+      "built": "2026-12-06T19:57:43.3510182Z",
+      "files": [
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.2.8/TamRoy-v2.2.8-win64.zip",
+          "sha256": "a79e9b351c1d9d3ade4a83f3f2b7d7586b08969477787886f20342210628d8e8",
+          "size": 1517120774,
+          "base": ""
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.2.8/TamRoy-v2.2.8-patch-from-2.2.4.zip",
+          "sha256": "2a3665a7630a51d96c15d6b12beaad37c1ac6d19dd887622b387384d08489ea2",
+          "size": 575119654,
+          "base": "2.2.4"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.2.8/TamRoy-v2.2.8-patch-from-2.2.6.zip",
+          "sha256": "b02b0d530ab3c1d1c08bcd872ccfece8016f5e384fd6771eea2b6ed8ab154e14",
+          "size": 575107743,
+          "base": "2.2.6"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.2.8/TamRoy-v2.2.8-patch-from-2.2.7.zip",
+          "sha256": "e5b19c9eb4662b133d6c0691b9ff63fbcbb91142d81da5f0785a4c7d66a0bcf0",
+          "size": 575093192,
+          "base": "2.2.7"
+        }
+      ]
+    },
+    {
       "ver": "2.2.7",
       "channel": "main",
       "notes": "ซูมคลิป/จอใหญ่ · F5 ปรับขนาดรูป/ต่อแถว · เริ่มแบบเลื่อน",
