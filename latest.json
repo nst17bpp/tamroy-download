@@ -1,6 +1,43 @@
 {
   "versions": [
     {
+      "ver": "2.4.0",
+      "channel": "main",
+      "notes": "AI ใบหน้าใหม่ หาหน้า+เทียบหน้าแม่นขึ้น",
+      "built": "2026-12-07T20:01:08.3499342Z",
+      "files": [
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.4.0/TamRoy-v2.4.0-win64.zip",
+          "sha256": "6f79cd2e30c40773a1513e787f526e983d284948648d0e05d99c70f3d9dce8a9",
+          "size": 1439192586,
+          "base": ""
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.4.0/TamRoy-v2.4.0-patch-from-2.2.9.zip",
+          "sha256": "1035cdcac3ecfc897aef42b294a116fcf5db27c8622027024264a15eed1834dc",
+          "size": 367913898,
+          "base": "2.2.9"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.4.0/TamRoy-v2.4.0-patch-from-2.3.0.zip",
+          "sha256": "de6b8e7b578c16d88d0c7c162cc2d225eff1af9e54601afed7f15f49bf58179d",
+          "size": 183733526,
+          "base": "2.3.0"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.4.0/TamRoy-v2.4.0-patch-from-2.3.1.zip",
+          "sha256": "b4088b10229c2e846fa4cbf6f01a80b604c6fe1d53f9294037c1089ec4db0917",
+          "size": 183684435,
+          "base": "2.3.1"
+        }
+      ],
+      "setup": {
+        "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.4.0/TamRoy-Setup-v2.4.0.exe",
+        "sha256": "d8fb5995fc6c4ca0065f28f46c0796bf4530d3dd719d8ccba6258bca04f738e2",
+        "size": 1324410117
+      }
+    },
+    {
       "ver": "2.3.1",
       "channel": "main",
       "notes": "ดูวิดีโอพร้อมกรอบ กดรถ=หาคันนี้ + ลดรายการซ้ำ",
