@@ -1,6 +1,43 @@
 {
   "versions": [
     {
+      "ver": "2.3.0",
+      "channel": "main",
+      "notes": "AI หาคนนี้/หาคันนี้ตัวใหม่ แม่นขึ้น · มอไซดูคนขี่ด้วย",
+      "built": "2026-12-07T09:04:16.3141039Z",
+      "files": [
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.3.0/TamRoy-v2.3.0-win64.zip",
+          "sha256": "a3d6c1b715b605b63b85b47e8c850ae26bc49909870b9558200f68b3215f1b12",
+          "size": 1506511135,
+          "base": ""
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.3.0/TamRoy-v2.3.0-patch-from-2.2.7.zip",
+          "sha256": "4d58ea7cd31442db23ed46a6a63f0abd4b51c4b722303e1ba2f3bcef82d476d2",
+          "size": 759446306,
+          "base": "2.2.7"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.3.0/TamRoy-v2.3.0-patch-from-2.2.8.zip",
+          "sha256": "5dc3146220fa3cfbc065c8a38b28bc9ad4f18dea0cc933a5c4324a75e0500639",
+          "size": 238939089,
+          "base": "2.2.8"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.3.0/TamRoy-v2.3.0-patch-from-2.2.9.zip",
+          "sha256": "768d231d24b3d00787bc04f87ef1e758b7f84e6d8c852924f3484fc4e0e850ee",
+          "size": 238916266,
+          "base": "2.2.9"
+        }
+      ],
+      "setup": {
+        "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.3.0/TamRoy-Setup-v2.3.0.exe",
+        "sha256": "8b084650b7f7ff89a6236ee03326ef9bcf1f955d059f3c85a62128fd21e17e3d",
+        "size": 1394672305
+      }
+    },
+    {
       "ver": "2.2.9",
       "channel": "main",
       "notes": "ตัวติดตั้งใหม่ อัปเดตปิดเปิดเอง ดาวเก็บคลิป ย้ายข้อมูลเร็ว",
