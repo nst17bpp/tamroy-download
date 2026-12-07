@@ -1,6 +1,43 @@
 {
   "versions": [
     {
+      "ver": "2.3.1",
+      "channel": "main",
+      "notes": "ดูวิดีโอพร้อมกรอบ กดรถ=หาคันนี้ + ลดรายการซ้ำ",
+      "built": "2026-12-07T13:19:16.4642556Z",
+      "files": [
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.3.1/TamRoy-v2.3.1-win64.zip",
+          "sha256": "6ea4f6f9fe5d59787541ffcef10dd9fc180e3f15c5fbd1dc387fcd7eeb4cc5f0",
+          "size": 1506516885,
+          "base": ""
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.3.1/TamRoy-v2.3.1-patch-from-2.2.8.zip",
+          "sha256": "3804814f5942672691e4da04181d8d8c884bc5c030da8cdaf92e6b070116943d",
+          "size": 238972278,
+          "base": "2.2.8"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.3.1/TamRoy-v2.3.1-patch-from-2.2.9.zip",
+          "sha256": "6b950a585d67ab410ff0fccf5a95399d49c50653682a89c9be117f3f769fd57f",
+          "size": 238949460,
+          "base": "2.2.9"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.3.1/TamRoy-v2.3.1-patch-from-2.3.0.zip",
+          "sha256": "3e3f55476ecaf3019a25711a9bde54efa185b90f4aa0137a8b416e05c7c24d72",
+          "size": 54769082,
+          "base": "2.3.0"
+        }
+      ],
+      "setup": {
+        "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.3.1/TamRoy-Setup-v2.3.1.exe",
+        "sha256": "f4d0d1010e45c8ef00862c07751d7239dde7df6a6c2a9222f7679be8a5579764",
+        "size": 1394678007
+      }
+    },
+    {
       "ver": "2.3.0",
       "channel": "main",
       "notes": "AI หาคนนี้/หาคันนี้ตัวใหม่ แม่นขึ้น · มอไซดูคนขี่ด้วย",
