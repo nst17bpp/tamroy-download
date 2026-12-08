@@ -1,6 +1,43 @@
 {
   "versions": [
     {
+      "ver": "2.5.0",
+      "channel": "main",
+      "notes": "ลดซ้ำรถยนต์ สีขาว/ดำแม่นขึ้น AI ดูประเภทตัวใหญ่",
+      "built": "2026-12-08T06:11:36.5171498Z",
+      "files": [
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.5.0/TamRoy-v2.5.0-win64.zip",
+          "sha256": "1f3249e65bd7610df7953b20bc28eb7f99eeaa0fddbc1ec8bb92b9a0a81a427f",
+          "size": 1483832549,
+          "base": ""
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.5.0/TamRoy-v2.5.0-patch-from-2.3.0.zip",
+          "sha256": "20a0c5cc9ab037f34c712d3d8da81adfed49298189e5d755826f77313c113a6a",
+          "size": 257078756,
+          "base": "2.3.0"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.5.0/TamRoy-v2.5.0-patch-from-2.3.1.zip",
+          "sha256": "68dadef774373e6e0c9c1d1a3631861cfc2affd8b6a4a8576fe67b6084ae8056",
+          "size": 257029665,
+          "base": "2.3.1"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.5.0/TamRoy-v2.5.0-patch-from-2.4.0.zip",
+          "sha256": "789ab15d89b02af9fa7d1994a12637ab820521131eaed67f593e0a2b2ec9a7a3",
+          "size": 128069813,
+          "base": "2.4.0"
+        }
+      ],
+      "setup": {
+        "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.5.0/TamRoy-Setup-v2.5.0.exe",
+        "sha256": "fc16ce323027b0686c41e84dae0e6da27fb5adf340c270abfddf465d4715436b",
+        "size": 1368237188
+      }
+    },
+    {
       "ver": "2.4.0",
       "channel": "main",
       "notes": "AI ใบหน้าใหม่ หาหน้า+เทียบหน้าแม่นขึ้น",
