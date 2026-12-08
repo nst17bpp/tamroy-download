@@ -1,6 +1,43 @@
 {
   "versions": [
     {
+      "ver": "2.5.1",
+      "channel": "main",
+      "notes": "แถบบนบอกงานปรับสีผลเก่า ไม่ขึ้นว่ากำลังวิเคราะห์",
+      "built": "2026-12-08T07:22:24.1193952Z",
+      "files": [
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.5.1/TamRoy-v2.5.1-win64.zip",
+          "sha256": "b47f99ae666f908e364934831b06173e12f927af190c072cb25a69935cf8b38c",
+          "size": 1483832411,
+          "base": ""
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.5.1/TamRoy-v2.5.1-patch-from-2.3.1.zip",
+          "sha256": "597ce14362a1534902fff8adf68e4ad5275f5fdd61f8f86b5226b9ee2c010336",
+          "size": 257066601,
+          "base": "2.3.1"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.5.1/TamRoy-v2.5.1-patch-from-2.4.0.zip",
+          "sha256": "9f86b35e931ffcb2739a4a057644d746c73bb64a448038539daeb012ceff21cb",
+          "size": 128106758,
+          "base": "2.4.0"
+        },
+        {
+          "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.5.1/TamRoy-v2.5.1-patch-from-2.5.0.zip",
+          "sha256": "8f62e2387b9bd53cc44d9e5600ad68b5482d6027ffabdee0e81e3eb68b0b6eca",
+          "size": 54754625,
+          "base": "2.5.0"
+        }
+      ],
+      "setup": {
+        "url": "https://github.com/nst17bpp/tamroy-download/releases/download/v2.5.1/TamRoy-Setup-v2.5.1.exe",
+        "sha256": "496e78ff5bc2e2884b7fa4bf5c03065c5bf3fe60c0b1a7e98b9103b3c2f9f182",
+        "size": 1368239969
+      }
+    },
+    {
       "ver": "2.5.0",
       "channel": "main",
       "notes": "ลดซ้ำรถยนต์ สีขาว/ดำแม่นขึ้น AI ดูประเภทตัวใหญ่",
